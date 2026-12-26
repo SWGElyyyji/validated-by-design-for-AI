@@ -24,7 +24,7 @@ Each publication version has a dedicated directory.
 
 Example:
 
-releases/v1.0.0/
+releases/v2.0.0/
 
 The directory contains:
 
@@ -40,7 +40,7 @@ validated-by-design-for-ai-book-N-vX.Y.Z.pdf
 
 Example:
 
-validated-by-design-for-ai-book-1-v1.0.0.pdf
+validated-by-design-for-ai-book-2-v2.0.0.pdf
 
 N identifies the book.
 
@@ -61,8 +61,8 @@ Before publication:
 9. Copy the final PDF into its release directory.
 10. Create release notes.
 11. Generate the SHA-256 checksum.
-12. Update citation metadata.
-13. Update Zenodo metadata if applicable.
+12. Update citation metadata in CITATION.cff.
+13. Update Zenodo metadata in .zenodo.json if applicable.
 14. Update the README and landing page.
 15. Run release verification.
 
@@ -91,7 +91,7 @@ Create a release using the matching version tag.
 
 Example:
 
-v1.0.0
+v2.0.0
 
 Use the content of RELEASE-NOTES.md as the
 release description.

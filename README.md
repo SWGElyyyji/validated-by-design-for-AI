@@ -38,17 +38,23 @@ The PDF is the canonical edition of Paper 1.
 
 ### Paper 2 — Technical Reference Architecture
 
-**Validated-by-Design for AI — Technical Reference Architecture**
+**Validated-by-Design for AI — Paper 2: Technical Reference Architecture**
 
-Paper 2 provides the technical depth for architects, AI engineers, platform teams, and Quality organisations. It translates the governance and assurance principles into architecture patterns covering model and agent lifecycle controls, identity, policy enforcement, monitoring, traceability, and evidence generation.
+Paper 2 provides the technical depth for architects, AI engineers, platform teams, and Quality organisations. It translates the governance and assurance principles into architecture patterns covering ML, GenAI, and agent lifecycle controls, identity, policy enforcement, monitoring, traceability, and evidence generation.
 
-**Authors:** To be confirmed  
-**Version:** To be announced  
-**Status:** Planned
+**Authors:** Steven Schmidt and Gupta Tulluri  
+**Version:** v2.0.0  
+**License:** [CC BY 4.0](LICENSE)  
+**Release date:** 26 December 2026  
+**Status:** Published
 
 **Read Paper 2**
 
-Publication forthcoming.
+[Download v2.0.0 - Technical Reference Architecture](releases/v2.0.0/validated-by-design-for-ai-book-2-v2.0.0.pdf?raw=true)
+
+[View Release Notes](releases/v2.0.0/RELEASE-NOTES.md)
+
+The PDF is the canonical edition of Paper 2.
 
 ---
 

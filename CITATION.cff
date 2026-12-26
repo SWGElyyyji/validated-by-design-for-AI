@@ -7,8 +7,8 @@ message: >-
 type: report
 
 title: >-
-  Validated-by-Design for AI:
-  Proving Control of AI in GxP, Continuously
+  Validated-by-Design for AI - Paper 2:
+  Technical Reference Architecture
 
 authors:
   - family-names: Schmidt
@@ -16,19 +16,24 @@ authors:
     family-names: Tulluri
     given-names: Gupta
 
-version: 1.0.2
+version: 2.0.0
 license: CC-BY-4.0
 
 abstract: >-
-  This whitepaper series explores risk-based governance,
-  validation, human oversight and continuous assurance
-  for artificial intelligence in regulated GxP environments.
+  Paper 2 of the Validated-by-Design for AI whitepaper series
+  translates governance and assurance principles into a technical
+  reference architecture for controlled, traceable and continuously
+  assured AI systems in regulated GxP environments.
 
 keywords:
   - Artificial Intelligence
   - GxP
+  - Technical Reference Architecture
   - AI Governance
   - Computer System Validation
   - Continuous Assurance
   - Human Oversight
-  - Regulated Industries
+  - Machine Learning
+  - Generative AI
+  - AI Agents
+  - Traceability

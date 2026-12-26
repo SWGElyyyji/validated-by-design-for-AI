@@ -1,6 +1,6 @@
 {
-  "title": "Validated-by-Design for AI: Proving Control of AI in GxP, Continuously",
-  "description": "A whitepaper series exploring risk-based AI governance, validation, human oversight and continuous assurance in regulated GxP environments.",
+  "title": "Validated-by-Design for AI - Paper 2: Technical Reference Architecture for AI",
+  "description": "Paper 2 of the Validated-by-Design for AI whitepaper series translates governance and assurance principles into a technical reference architecture for controlled, traceable and continuously assured AI systems in regulated GxP environments. It covers ML, GenAI and agents, use-case classification, autonomy controls, lifecycle locking, human oversight, continuous monitoring, evidence storage and supplier-provided AI.",
   "creators": [
   {
     "name": "Schmidt, Steven"
@@ -12,13 +12,20 @@
   "keywords": [
     "Artificial Intelligence",
     "GxP",
+    "Technical Reference Architecture",
     "AI Governance",
     "Computer System Validation",
     "Continuous Assurance",
     "Human Oversight",
-    "Regulated Industries"
+    "Machine Learning",
+    "Generative AI",
+    "AI Agents",
+    "Traceability"
   ],
   "upload_type": "publication",
   "publication_type": "report",
-  "language": "eng"
+  "publication_date": "2026-12-26",
+  "language": "eng",
+  "version": "2.0.0",
+  "license": "CC-BY-4.0"
 }

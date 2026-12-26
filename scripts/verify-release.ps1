@@ -19,6 +19,11 @@ $releases = @(
         Version = "v1.0.2"
         Book = "1"
         Pdf = "validated-by-design-for-ai-book-1-v1.0.2.pdf"
+    },
+    @{
+        Version = "v2.0.0"
+        Book = "2"
+        Pdf = "validated-by-design-for-ai-book-2-v2.0.0.pdf"
     }
 )
 
